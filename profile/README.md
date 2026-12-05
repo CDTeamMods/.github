@@ -14,7 +14,7 @@ A CDTeam acredita que **tecnologia de qualidade deve ser acessível a todos**. P
 ## 🚀 Nossos Projetos
 
 ### 🚧 Projetos/Fork em desenvolvimento
-- Nada
+- [CDWa](https://github.com/CDTeamMods/CDWa)
 
 ## 🔧 Projetos/Fork Completos
 - [TI-WebControl](https://github.com/CDTeamMods/TI-WebControl)
